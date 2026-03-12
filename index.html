@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сайти Ман</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+header{
+    background:#2c3e50;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#34495e;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.container{
+    padding:40px;
+    text-align:center;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+    background:#3498db;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#2980b9;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:15px;
+    position:fixed;
+    bottom:0;
+    width:100%;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Хуш омадед ба сайти ман</h1>
+<p>Ин вебсайт бо HTML CSS ва JavaScript сохта шудааст</p>
+</header>
+
+<nav>
+<a href="#">Асосӣ</a>
+<a href="#">Дар бораи мо</a>
+<a href="#">Хизматҳо</a>
+<a href="#">Тамос</a>
+</nav>
+
+<div class="container">
+<h2>Салом!</h2>
+<p>Агар ту тугмаро пахш кунӣ паём мебарояд.</p>
+
+<button onclick="showMessage()">Пахш кун</button>
+</div>
+
+<footer>
+© 2026 Сайти ман
+</footer>
+
+<script>
+function showMessage(){
+    alert("Салом! Ташаккур барои дидани сайт 😊");
+}
+</script>
+
+</body>
+</html>
